@@ -66,7 +66,7 @@ function iconHTML(size, scale) {
 @font-face{font-family:AR;src:url(data:font/woff2;base64,${font}) format('woff2');font-weight:700}
 html,body{margin:0;padding:0;height:100%;background:${B.icon.field};overflow:hidden}
 .c{width:100vw;height:100vh;display:flex;align-items:center;justify-content:center}
-.t{font-family:AR;font-weight:700;color:${B.icon.gold};font-size:${fs2}px;line-height:1;transform:translateY(-2%)}
+.t{font-family:AR;font-weight:700;color:${B.icon.gold};font-size:${fs2}px;line-height:1;position:relative;top:-6vh}
 </style><div class="c"><div class="t">${B.name}</div></div>`;
 }
 const CHROME = '/usr/bin/google-chrome';
