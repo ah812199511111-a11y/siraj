@@ -1,4 +1,4 @@
-const V = 'siraj-v1';
+const V = 'siraj-v2';
 const CORE = ['./', 'index.html', 'app.js', 'quran.json', 'app.css','brand.css','brand.js','fonts/aref-400.woff2','fonts/aref-700.woff2','fonts/amiri-400.woff2','brand.css','brand.js','fonts/aref-400.woff2','fonts/aref-700.woff2','fonts/amiri-400.woff2', 'manifest.json', 'icon-192.png', 'icon-512.png', 'icon-180.png','icon-maskable-192.png','icon-maskable-512.png','art/quran.webp','art/beads.webp','art/prayer.webp','art/sun.webp','art/moon.webp','art/sleep.webp','art/dawn.webp','art/bath.webp','art/wudu.webp','art/mosque.webp','art/home.webp','art/meal.webp'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== V && k !== 'zad-media' && k !== 'zad-mf').map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
