@@ -1,4 +1,4 @@
-const V = 'siraj-v4';
+const V = 'siraj-v6';
 const P = 'siraj-';
 const MEDIA = P + 'media';
 const MF = P + 'mf';
